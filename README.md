@@ -1,19 +1,18 @@
 # 👋 Hi, I'm Shubham Kumar
 
-### QA Automation Engineer | Java Developer | AWS & DevOps Enthusiast
+### QA Automation Engineer | Playwright | AWS & DevOps Enthusiast
 
 Welcome to my GitHub profile! 👋
 
-I'm a Software Tester passionate about software quality, test automation, backend development, cloud technologies, and DevOps.
+I'm a Software Tester passionate about software quality, test automation, cloud technologies, and DevOps.
 
 I enjoy building reliable automation solutions, learning modern technologies, and continuously improving my technical skills.
 
 ### 🚀 About Me
 
 - 🧪 Working with Manual Testing and Automation Testing
-- 🎭 Automation testing using Playwright
+- 🎭 Automation Testing using Playwright
 - 💻 Programming with JavaScript and Core Java
-- ☕ Learning Java Development with Spring Boot
 - ☁️ Exploring AWS Cloud Technologies
 - ⚙️ Interested in DevOps, CI/CD and automation
 - 🗄️ Working with SQL and PostgreSQL
@@ -33,20 +32,15 @@ I enjoy building reliable automation solutions, learning modern technologies, an
 - Manual Testing
 - Automation Testing
 - Cross-Browser Testing
-
-**Backend Development**
-- Core Java
-- Spring Boot
-- JDBC
-- Spring Data JPA
-- REST API Fundamentals
+- API Testing
 
 **Cloud & DevOps**
 - AWS Cloud
 - Git & GitHub
 - CI/CD Fundamentals
 - DevOps Fundamentals
-- Maven
+- Docker
+- Jenkins
 
 **Database**
 - PostgreSQL
@@ -54,9 +48,9 @@ I enjoy building reliable automation solutions, learning modern technologies, an
 
 **Development Tools**
 - VS Code
-- Spring Tool Suite (STS)
 - Git
 - GitHub
+- Postman
 
 ---
 
@@ -67,18 +61,14 @@ I enjoy building reliable automation solutions, learning modern technologies, an
 - Cross-Browser Testing
 - Playwright Test Framework
 - Test Execution and Debugging
+- API Automation Testing
 
-**☕ Java & Spring Boot**
-- Spring Boot Applications
-- Dependency Injection
-- JDBC Database Operations
-- Spring Data JPA
-- PostgreSQL Integration
-
-**☁️ AWS & DevOps Learning**
+**☁️ AWS & DevOps**
 - AWS Cloud Practice
 - CI/CD Learning
 - Git and GitHub Workflows
+- Docker Practice
+- Linux Commands
 - DevOps Concepts
 
 ---
@@ -86,10 +76,11 @@ I enjoy building reliable automation solutions, learning modern technologies, an
 ### 📚 Currently Learning
 
 - Advanced Playwright Automation
-- Java Development
-- Spring Boot & REST APIs
+- JavaScript Automation
+- API Testing
 - AWS Cloud Services
 - DevOps & CI/CD Pipelines
+- Docker and Jenkins
 
 ---
 
@@ -109,4 +100,3 @@ I enjoy building reliable automation solutions, learning modern technologies, an
 ---
 
 ⭐ *Keep Learning | Keep Building | Keep Growing*
-
