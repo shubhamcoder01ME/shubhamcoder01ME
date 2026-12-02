@@ -1,102 +1,116 @@
 # 👋 Hi, I'm Shubham Kumar
 
-### QA Automation Engineer | Playwright | AWS & DevOps Enthusiast
+### QA Automation Engineer | Playwright | JavaScript | AWS & DevOps
 
-Welcome to my GitHub profile! 👋
+Welcome to my GitHub profile!
 
-I'm a Software Tester passionate about software quality, test automation, cloud technologies, and DevOps.
+I'm a QA Automation Engineer passionate about improving software quality through manual testing, automation, and continuous learning.
 
-I enjoy building reliable automation solutions, learning modern technologies, and continuously improving my technical skills.
+I enjoy exploring new technologies, building automation frameworks, testing APIs, and learning how modern applications are developed, tested, and deployed.
+
+---
 
 ### 🚀 About Me
 
-- 🧪 Working with Manual Testing and Automation Testing
-- 🎭 Automation Testing using Playwright
-- 💻 Programming with JavaScript and Core Java
-- ☁️ Exploring AWS Cloud Technologies
-- ⚙️ Interested in DevOps, CI/CD and automation
-- 🗄️ Working with SQL and PostgreSQL
-- 🎯 Passionate about continuous learning and building real-world projects
+- 🧪 Working as a QA Engineer with experience in Manual and Automation Testing
+- 🎭 Building UI automation using Playwright with JavaScript
+- 🔍 Experienced in functional, regression, sanity, and API testing
+- 💻 Working with JavaScript and Core Java
+- 🗄️ Practicing SQL and PostgreSQL
+- ☁️ Exploring AWS Cloud Services
+- ⚙️ Learning DevOps, Docker, Jenkins, and CI/CD
+- 📚 Always interested in learning new tools and improving my testing skills
 
 ---
 
 ### 🛠️ Technical Skills
 
-**Programming Languages**
-- Java
+**Programming**
 - JavaScript
+- Core Java
 - SQL
 
 **Testing & Automation**
 - Playwright
 - Manual Testing
 - Automation Testing
-- Cross-Browser Testing
 - API Testing
+- Functional Testing
+- Regression Testing
+- Cross-Browser Testing
 
 **Cloud & DevOps**
-- AWS Cloud
-- Git & GitHub
-- CI/CD Fundamentals
-- DevOps Fundamentals
+- AWS Fundamentals
+- Linux
 - Docker
 - Jenkins
+- CI/CD Fundamentals
 
 **Database**
 - PostgreSQL
 - SQL
 
-**Development Tools**
+**Tools & Technologies**
+- Git & GitHub
 - VS Code
-- Git
-- GitHub
 - Postman
+- Jira
 
 ---
 
-### 🚀 My Projects
+### 🚀 Projects & Practice
 
 **🎭 Playwright Automation**
-- UI Automation Testing
-- Cross-Browser Testing
-- Playwright Test Framework
-- Test Execution and Debugging
-- API Automation Testing
+- UI automation using Playwright and JavaScript
+- Test scripts and reusable test functions
+- Cross-browser testing
+- Test execution and debugging
+- API automation practice
 
-**☁️ AWS & DevOps**
-- AWS Cloud Practice
-- CI/CD Learning
-- Git and GitHub Workflows
-- Docker Practice
-- Linux Commands
-- DevOps Concepts
+**⚙️ QA & Automation Practice**
+- Manual testing scenarios
+- Functional and regression test cases
+- API testing and validation
+- SQL queries and database validation
+
+**☁️ AWS & DevOps Practice**
+- AWS EC2 fundamentals
+- Linux commands and server management
+- File transfer between local systems and EC2
+- Docker fundamentals
+- CI/CD concepts and Jenkins practice
 
 ---
 
 ### 📚 Currently Learning
 
 - Advanced Playwright Automation
-- JavaScript Automation
-- API Testing
+- JavaScript for Test Automation
+- API Automation
 - AWS Cloud Services
-- DevOps & CI/CD Pipelines
-- Docker and Jenkins
+- Linux and DevOps
+- Docker & Jenkins
+- CI/CD Pipelines
 
 ---
 
 ### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shubhamcoder01ME&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight)
-
----
-
-### 🤝 Connect With Me
-
-- 💼 LinkedIn: YOUR_LINKEDIN_URL
-- 🐙 GitHub: https://github.com/YOUR_GITHUB_USERNAME
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamcoder01ME&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
-⭐ *Keep Learning | Keep Building | Keep Growing*
+### 🤝 Let's Connect
+
+- 💼 **LinkedIn:** [Shubham Kumar](https://www.linkedin.com/in/shubham20021/)
+- 🐙 **GitHub:** [shubhamcoder01ME](https://github.com/shubhamcoder01ME)
+
+---
+
+### 💡 My Goal
+
+To become a skilled QA Automation Engineer by building strong testing fundamentals, developing reliable automation solutions, and continuously learning modern technologies.
+
+⭐ *Keep Learning. Keep Testing. Keep Growing.*
